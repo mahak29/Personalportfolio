@@ -364,7 +364,7 @@ export function HeroScene() {
             {/* Summary */}
             <motion.p initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 1.25, duration: 0.7 }}
               style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(0.875rem,1.4vw,1rem)", color: "#7A6A45", lineHeight: 1.8, margin: "0 0 2.5rem", maxWidth: 420 }}>
-              Full stack developer with 3+ years of experience building React and Next.js
+              Full stack developer with 4+ years of experience building React and Next.js
               applications, SaaS products, backend services, and cloud integrations.
             </motion.p>
 
