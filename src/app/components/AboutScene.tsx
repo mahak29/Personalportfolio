@@ -41,7 +41,7 @@ function useCountUp(target: number, active: boolean, duration = 1.6, prefix = ""
 }
 
 const STATS = [
-  { label: "Years of\nExperience", target: 3, suffix: "+", accent: "#F0C040" },
+  { label: "Years of\nExperience", target: 4, suffix: "+", accent: "#F0C040" },
   { label: "Lead Capture\nAutomated", target: 100, suffix: "%", accent: "#C9971C" },
   { label: "Follow-up\nTime Reduced", target: 70, prefix: "-", suffix: "%", accent: "#D4834A" },
   { label: "Payment\nDowntime", target: 0, suffix: "", accent: "#F0C040" },
@@ -49,16 +49,25 @@ const STATS = [
 
 const skills = [
   { name: "System Design", category: "Architecture", accent: "#F0C040" },
+  { name: "Microservices", category: "Architecture", accent: "#F0C040" },
   { name: "React.js", category: "Frontend", accent: "#61DAFB" },
   { name: "Next.js", category: "Frontend", accent: "#F5F0E6" },
   { name: "Node.js", category: "Backend", accent: "#68A063" },
+  { name: "NestJS", category: "Backend", accent: "#E7398D" },
+  { name: "Express.js", category: "Backend", accent: "#68A063" },
   { name: "TypeScript", category: "Language", accent: "#3178C6" },
   { name: "MongoDB", category: "Database", accent: "#47A248" },
+  { name: "PostgreSQL", category: "Database", accent: "#336791" },
+  { name: "Prisma", category: "ORM", accent: "#0C344B" },
   { name: "Redis", category: "Database", accent: "#DC382D" },
+  { name: "Firebase", category: "Database", accent: "#FFA500" },
   { name: "AWS Lambda", category: "Cloud", accent: "#FF9900" },
+  { name: "Docker", category: "DevOps", accent: "#2496ED" },
   { name: "WebSockets", category: "Realtime", accent: "#F0C040" },
   { name: "BullMQ", category: "Queues", accent: "#D4834A" },
+  { name: "OpenAI API", category: "AI", accent: "#412991" },
   { name: "Stripe", category: "Payments", accent: "#635BFF" },
+  { name: "Razorpay", category: "Payments", accent: "#1A73E8" },
   { name: "WhatsApp API", category: "Integration", accent: "#25D366" },
   { name: "CI/CD", category: "DevOps", accent: "#C9971C" },
 ];
