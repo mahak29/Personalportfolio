@@ -16,12 +16,28 @@ function useInView(threshold = 0.08) {
 
 const jobs = [
   {
+    title: "Senior Software Engineer",
+    company: "Shree Maruti Integrated Logistics",
+    period: "Aug 2026 – Present",
+    location: "Ahmedabad, India",
+    accent: "#F0C040",
+    tag: "CURRENT",
+    highlights: [
+      { metric: "350+", label: "Microservices", detail: "Architected and delivered enterprise IAM system (authentication & authorization) as single auth service across all company products handling 150,000+ shipments per day" },
+      { metric: "24+", label: "Modules managed", detail: "Built multi-channel Communication module (SMS, email, WhatsApp) on pluggable provider architecture enabling vendor switching platform-wide with zero product code change" },
+      { metric: "100%", label: "Backward compatible", detail: "Spearheaded migration of core backend services from Java to NestJS with full backward compatibility — zero downtime deployment" },
+      { metric: "5-7", label: "Engineers led", detail: "Led and mentored team across 24+ modules, owning code reviews, technical direction, and triaging bugs to closure" },
+      { metric: "5", label: "NBA modules", detail: "Defined system requirements for NBA platform (Onboarding, Rate Card, Booking, Invoice, Reports) including Channel Partner onboarding and Reverse Pickup end-to-end" },
+    ],
+    stack: ["NestJS", "TypeScript", "Microservices", "PostgreSQL", "MongoDB", "Redis", "Docker", "AWS", "System Design", "IAM", "Event-Driven Architecture"],
+  },
+  {
     title: "Full Stack Engineer",
     company: "CodnestX Tech Dynamics",
     period: "May 2024 – Apr 2026",
     location: "Ahmedabad, India",
     accent: "#C9971C",
-    tag: "CURRENT",
+    tag: "",
     highlights: [
       { metric: "−40%", label: "Agent task-switching", detail: "Production React.js CRM with RBAC for 4+ user types, dynamic lead pipelines, real-time status updates" },
       { metric: "−35%", label: "UI dev time", detail: "Built reusable component library — forms, modals, data tables — enforcing a consistent design system" },
