@@ -16,7 +16,7 @@ function AnimatedName({ ready }: { ready: boolean }) {
   const last  = "Bansal".split("");
   return (
     <div style={{ perspective: 900 }}>
-      <h1 aria-label="Mahak Bansal, Full Stack Developer" style={{ margin: 0 }}>
+      <h1 aria-label="Mahak Bansal, Senior Software Engineer" style={{ margin: 0 }}>
         <span style={{ fontFamily: "Inter,sans-serif", fontWeight: 800, fontSize: "clamp(4rem, 11vw, 10rem)", letterSpacing: "-0.05em", color: "#F5F0E6", lineHeight: 0.88, display: "flex" }}>
           {first.map((ch, i) => <motion.span key={i} custom={i} variants={v} initial="hidden" animate={ready ? "visible" : "hidden"} style={{ display: "inline-block" }}>{ch}</motion.span>)}
         </span>
@@ -357,14 +357,14 @@ export function HeroScene() {
               style={{ display: "flex", alignItems: "center", gap: "0.875rem", marginBottom: "1.25rem" }}>
               <div style={{ width: 28, height: 1.5, background: "#C9971C", borderRadius: 1 }} />
               <span style={{ fontFamily: "Inter,sans-serif", fontWeight: 500, fontSize: "clamp(0.875rem,1.5vw,1.05rem)", color: "#C9971C" }}>
-                Full Stack Developer
+                Senior Software Engineer
               </span>
             </motion.div>
 
             {/* Summary */}
             <motion.p initial={{ opacity: 0 }} animate={ready ? { opacity: 1 } : {}} transition={{ delay: 1.25, duration: 0.7 }}
               style={{ fontFamily: "Inter,sans-serif", fontSize: "clamp(0.875rem,1.4vw,1rem)", color: "#7A6A45", lineHeight: 1.8, margin: "0 0 2.5rem", maxWidth: 420 }}>
-              Full stack developer with 4+ years of experience building React and Next.js
+              Senior Software Engineer with 4+ years of experience building React and Next.js
               applications, SaaS products, backend services, and cloud integrations.
             </motion.p>
 

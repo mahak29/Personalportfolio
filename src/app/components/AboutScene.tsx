@@ -223,9 +223,9 @@ export function AboutScene() {
             transition={{ duration: 0.7, delay: 0.32, ease: [0.16, 1, 0.3, 1] }}
             style={{ maxWidth: 700, margin: 0, fontFamily: "Inter,sans-serif", fontSize: "clamp(0.95rem,1.5vw,1.08rem)", color: "#9A8758", lineHeight: 1.85 }}
           >
-            I am a full stack developer based in Ahmedabad, working with React, Next.js, Node.js, TypeScript,
-            MongoDB, Redis, and AWS. I turn product ideas into fast, secure, and scalable web
-            applications, from frontend design and APIs to databases, deployment, and monitoring.
+            I am a Senior Software Engineer based in Ahmedabad, working with React, Next.js, Node.js, NestJS, TypeScript,
+            PostgreSQL, MongoDB, Redis, and AWS. I architect and build complete web products—from system design and APIs
+            to databases, deployment, and monitoring—turning product ideas into fast, secure, and scalable applications.
           </motion.p>
         </div>
 
